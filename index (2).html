@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warung Seblak Mantul</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffe4ec;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #ff82a9;
+            padding: 30px;
+            text-align: center;
+            color: white;
+        }
+
+        nav {
+            background: #ff99bb;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            margin: 0 15px;
+        }
+
+        section {
+            padding: 30px;
+        }
+
+        .menu-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .menu-card {
+            background: #ffffff;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0px 4px 10px rgba(255, 0, 102, 0.2);
+        }
+
+        .menu-card h3 {
+            color: #ff4d88;
+        }
+
+        .harga {
+            font-size: 18px;
+            font-weight: bold;
+            color: #ff0066;
+        }
+
+        .payment-container, .contact, .testi {
+            background: #fff;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0px 4px 10px rgba(255, 0, 102, 0.2);
+            margin-bottom: 30px;
+        }
+
+        footer {
+            background: #ff82a9;
+            padding: 20px;
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+        }
+
+        .qr-box {
+            background: #ffe6f2;
+            padding: 10px;
+            border-radius: 12px;
+            text-align: center;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Warung Seblak Mantul 🔥</h1>
+    <p>Pedas Nikmat, Bikin Nagih!</p>
+</header>
+
+<nav>
+    <a href="#menu">Menu</a>
+    <a href="#pembayaran">Pembayaran</a>
+    <a href="#testimoni">Testimoni</a>
+    <a href="#kontak">Kontak</a>
+</nav>
+
+<section id="menu">
+    <h2>🍜 Daftar Menu Seblak</h2>
+
+    <div class="menu-container">
+
+        <div class="menu-card">
+            <h3>Seblak Original</h3>
+            <p>Kerupuk basah kuah pedas, bawang, dan kencur asli.</p>
+            <p class="harga">Rp 10.000</p>
+        </div>
+
+        <div class="menu-card">
+            <h3>Seblak Ceker</h3>
+            <p>Ceker empuk dengan kuah gurih pedas.</p>
+            <p class="harga">Rp 15.000</p>
+        </div>
+
+        <div class="menu-card">
+            <h3>Seblak Level 1–5</h3>
+            <p>Pilih level pedas sesuai kemampuan! Cocok untuk semua.</p>
+            <p class="harga">Mulai Rp 12.000</p>
+        </div>
+
+        <div class="menu-card">
+            <h3>Seblak Spesial Komplit</h3>
+            <p>Mie, bakso, sosis, kerupuk, sayur, dan telur.</p>
+            <p class="harga">Rp 20.000</p>
+        </div>
+
+        <div class="menu-card">
+            <h3>Seblak Makaroni</h3>
+            <p>Makaroni lembut dengan kuah pedas creamy.</p>
+            <p class="harga">Rp 13.000</p>
+        </div>
+
+        <div class="menu-card">
+            <h3>Seblak Baso Aci</h3>
+            <p>Kuah pedas gurih dengan baso aci kenyal.</p>
+            <p class="harga">Rp 17.000</p>
+        </div>
+
+        <div class="menu-card">
+            <h3>Seblak Seafood</h3>
+            <p>Udang, crabstick, bakso ikan, plus kuah pedas segar.</p>
+            <p class="harga">Rp 23.000</p>
+        </div>
+
+        <div class="menu-card">
+            <h3>Seblak Tulang</h3>
+            <p>Tulang muda dengan rasa pedas nagih.</p>
+            <p class="harga">Rp 15.000</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="pembayaran">
+    <h2>💳 Metode Pembayaran</h2>
+
+    <div class="payment-container">
+
+        <h3>QRIS</h3>
+        <div class="qr-box">
+            <p>Scan QRIS untuk bayar cepat & mudah</p>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/QRIS_logo.svg/512px-QRIS_logo.svg.png" alt="QRIS" width="150">
+        </div>
+
+        <h3>Transfer Bank</h3>
+        <ul>
+            <li><b>BCA</b> — 1234567890 a.n Warung Seblak Mantul</li>
+            <li><b>Mandiri</b> — 0987654321 a.n Warung Seblak Mantul</li>
+            <li><b>BRI</b> — 5566778899 a.n Warung Seblak Mantul</li>
+        </ul>
+
+        <h3>E-Wallet</h3>
+        <ul>
+            <li>Gopay — 0812-3456-7890</li>
+            <li>OVO — 0812-3456-7890</li>
+            <li>Dana — 0812-3456-7890</li>
+        </ul>
+
+        <h3>COD (Bayar di Tempat)</h3>
+        <p>Berlaku untuk area radius 3 km dari warung.</p>
+    </div>
+</section>
+
+<section id="testimoni">
+    <h2>⭐ Testimoni Pelanggan</h2>
+
+    <div class="testi">
+        <p>"Seblaknya pedes tapi nagih! Porsinya banyak dan murah!" – <b>Salsa</b></p>
+        <p>"Level 5 bikin nangis tapi enak banget 😭🔥" – <b>Dio</b></p>
+        <p>"Seblak ceker favorit aku! Cekernya empuk banget." – <b>Nia</b></p>
+    </div>
+</section>
+
+<section id="kontak">
+    <h2>📍 Kontak & Alamat</h2>
+
+    <div class="contact">
+        <p><b>Alamat:</b> Jl. Mawar No. 23, Pasar Tanah Tinggi</p>
+        <p><b>WhatsApp:</b> 0812-9876-5432</p>
+        <p><b>Instagram:</b> @seblakmantul.id</p>
+        <p><b>Jam Buka:</b> 10.00 – 22.00</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Warung Seblak Mantul — Pedas Nikmat Sampai Ketagihan!</p>
+</footer>
+
+</body>
+</html>
